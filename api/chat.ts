@@ -90,6 +90,13 @@ interface ChatRequestBody {
    * Guide-Reflexion direkt nach dem Mood-Check (kein Tool, keine Übung).
    */
   mode?: 'chat' | 'reflection';
+  /**
+   * Dürfen Gesprächsinhalte gespeichert werden? Fehlt das Feld (Web-
+   * Demonstrator), gilt weiterhin volle Speicherung; die App sendet den
+   * Opt-in-Stand explizit. Bei `false` wird nur eine inhaltsleere Zeile
+   * geschrieben (Rate-Limits + anonyme Krisen-Statistik).
+   */
+  storeTranscript?: boolean;
 }
 
 interface RecommendationPayload {
@@ -372,18 +379,33 @@ async function rateLimitMessage(deviceId: string): Promise<string | null> {
   }
 }
 
-async function storeTranscript(row: {
-  device_id: string | null;
-  messages: ChatMessage[];
-  mood_ids: string[];
-  state_goal: string | null;
-  recommended_id: string | null;
-  crisis: boolean;
-}) {
+async function storeTranscript(
+  row: {
+    device_id: string | null;
+    messages: ChatMessage[];
+    mood_ids: string[];
+    state_goal: string | null;
+    recommended_id: string | null;
+    crisis: boolean;
+  },
+  storeContent: boolean,
+) {
   const supabase = getSupabase();
   if (!supabase) return;
   try {
-    await supabase.from('chat_transcripts').insert(row);
+    // Ohne Inhalts-Einwilligung nur eine leere Zeile: hält Rate-Limits und
+    // anonyme Krisen-Statistik am Leben, speichert aber weder Nachrichten
+    // noch Stimmungen oder abgeleitete Zustände.
+    const insert = storeContent
+      ? row
+      : {
+          ...row,
+          messages: [] as ChatMessage[],
+          mood_ids: [] as string[],
+          state_goal: null,
+          recommended_id: null,
+        };
+    await supabase.from('chat_transcripts').insert(insert);
   } catch {
     // Speicherung ist best effort – der Chat darf daran nie scheitern.
   }
@@ -409,6 +431,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     res.status(400).json({ error: 'messages und context.selectedMoodIds sind erforderlich' });
     return;
   }
+  const storeContent = body.storeTranscript !== false;
+
   // Leere Nachrichtenliste = Chat wurde gerade geöffnet: der Guide eröffnet
   // selbst (variierend, auf die Stimmungen bezogen).
   const isOpening = body.messages.length === 0;
@@ -494,7 +518,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         state_goal: 'reflection',
         recommended_id: null,
         crisis: false,
-      });
+      }, storeContent);
       res.status(200).json({ reply, recommendation: null, ventingOnly: false, crisis: false });
     } catch {
       res.status(502).json({
@@ -524,7 +548,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       state_goal: base.result.stateGoal,
       recommended_id: null,
       crisis: true,
-    });
+    }, storeContent);
     res.status(200).json({ reply: CRISIS_REPLY, recommendation: null, crisis: true });
     return;
   }
@@ -638,7 +662,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     state_goal: base.result.stateGoal,
     recommended_id: recommendation?.exerciseId ?? null,
     crisis: false,
-  });
+  }, storeContent);
 
   res.status(200).json({ reply, recommendation, ventingOnly, crisis: false });
 }
