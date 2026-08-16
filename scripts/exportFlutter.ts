@@ -19,11 +19,15 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { POSITION_GLYPHS } from '../src/assets/positionGlyphs.js';
 import { EXERCISES } from '../src/data/exercises.js';
+import { assignStepIndexes } from '../src/domain/narrationSteps.js';
+import { STILLNESS_LABELS, STILLNESS_POLICY } from '../src/domain/stillness.js';
 import { MOODS } from '../src/data/moods.js';
 import { NARRATION } from '../src/data/narration.js';
 import type {
   Exercise,
+  ExercisePosition,
   MoodProfile,
   PracticeFamily,
   StateGoal,
@@ -55,6 +59,15 @@ const STATE_GOAL_BENEFIT: Record<StateGoal, string> = {
   emotional_support: 'Unterstützt emotional',
   positive_integration: 'Stärkt Positives',
   evening_regulation: 'Beruhigt am Abend',
+};
+
+const POSITION_DART: Record<ExercisePosition, string> = {
+  sitzen: 'sitzen',
+  liegen: 'liegen',
+  stehen: 'stehen',
+  gehen: 'gehen',
+  sitzen_oder_liegen: 'sitzenOderLiegen',
+  frei: 'frei',
 };
 
 function intensityName(e: Exercise): string {
@@ -93,10 +106,17 @@ function moodProfileDart(p: MoodProfile, indent: string): string {
 function practiceDart(e: Exercise): string {
   const benefits = e.stateGoals.map((g) => dart(STATE_GOAL_BENEFIT[g]));
   const steps = e.instructions
-    .map(
-      (s) =>
-        `      InstructionStep(\n        durationSeconds: ${s.durationSeconds},\n        text:\n            ${dart(s.text)},\n      ),`,
-    )
+    .map((s) => {
+      const extra = [
+        s.position
+          ? `        position: PracticePosition.${POSITION_DART[s.position]},`
+          : null,
+        s.hold ? `        holdKind: HoldKind.${s.hold.kind === 'spüren' ? 'spueren' : s.hold.kind},` : null,
+      ]
+        .filter(Boolean)
+        .join('\n');
+      return `      InstructionStep(\n        durationSeconds: ${s.durationSeconds},\n        text:\n            ${dart(s.text)},\n${extra ? extra + '\n' : ''}      ),`;
+    })
     .join('\n');
   const stateGoals = e.stateGoals.map((g) => `StateGoal.${camel(g)}`);
   const longTermGoals = e.longTermGoals.map((g) => `LongTermGoal.${camel(g)}`);
@@ -140,6 +160,7 @@ function practiceDart(e: Exercise): string {
     activationLevel: ${e.intensity},
     emotionalDepth: ${e.emotionalDepth},
     depthCategory: DepthCategory.${e.depthCategory},
+    position: PracticePosition.${POSITION_DART[e.position]},
     targets: ${moodProfileDart(e.targets, '    ')},
 ${optional.join('\n')}${optional.length > 0 ? '\n' : ''}    instructions: [
 ${steps}
@@ -148,6 +169,7 @@ ${steps}
 }
 
 const practicesHeader = `// GENERATED — nicht von Hand bearbeiten.
+// dart format off
 // Quelle: innenzeit_recommender (src/data/exercises.ts).
 // Neu erzeugen mit:  npx tsx scripts/exportFlutter.ts  (im Recommender-Repo).
 
@@ -169,6 +191,7 @@ export function buildMoodProfilesDart(): string {
     (m) => `  ${dart(m.id)}: ${moodProfileDart(m.profile, '  ')},`,
   ).join('\n');
   return `// GENERATED — nicht von Hand bearbeiten.
+// dart format off
 // Quelle: innenzeit_recommender (src/data/moods.ts).
 // Neu erzeugen mit:  npx tsx scripts/exportFlutter.ts  (im Recommender-Repo).
 
@@ -187,9 +210,17 @@ export function buildNarrationJson(): string {
   const r = (n: number) => Math.round(n * 1000) / 1000;
   const narrationOut: Record<string, unknown> = {};
   for (const [id, n] of Object.entries(NARRATION)) {
+    const exercise = EXERCISES.find((e) => e.id === id);
+    // Explizites Zeile→Schritt-Mapping: die Player teilen Text nicht mehr
+    // selbst (fragile Regex-Duplikation entfällt). Bricht das Mapping, ist
+    // die Narration veraltet — der Validator macht daraus einen Fehler.
+    const steps = exercise
+      ? assignStepIndexes(exercise, n.lines.length)
+      : null;
     narrationOut[id] = {
       durationSeconds: r(n.durationSeconds),
-      lines: n.lines.map((l) => ({
+      lines: n.lines.map((l, li) => ({
+        ...(steps ? { step: steps[li] } : {}),
         text: l.text,
         start: r(l.startSeconds),
         end: r(l.endSeconds),
@@ -204,6 +235,73 @@ export function buildNarrationJson(): string {
   return JSON.stringify(narrationOut);
 }
 
+export function buildStillnessDart(): string {
+  const entries = (Object.keys(STILLNESS_POLICY) as PracticeFamily[])
+    .map((family) => {
+      const p = STILLNESS_POLICY[family];
+      const kind = p.kind === 'spüren' ? 'spueren' : p.kind;
+      return `  PracticeFamily.${family.replace(/_([a-z])/g, (_, c: string) => c.toUpperCase())}: StillnessPolicy(\n    kind: HoldKind.${kind},\n    visibleAfterSeconds: ${p.visibleAfterSeconds},\n    wantsImpulses: ${p.wantsImpulses},\n  ),`;
+    })
+    .join('\n');
+  const labels = (Object.keys(STILLNESS_LABELS) as (keyof typeof STILLNESS_LABELS)[])
+    .map((k) => `  HoldKind.${k === 'spüren' ? 'spueren' : k}: ${dart(STILLNESS_LABELS[k])},`)
+    .join('\n');
+  return `// GENERATED — nicht von Hand bearbeiten.
+// dart format off
+// Quelle: innenzeit_recommender (src/domain/stillness.ts).
+// Neu erzeugen mit:  npx tsx scripts/exportFlutter.ts  (im Recommender-Repo).
+
+import 'models.dart';
+
+/// Stille-Dramaturgie je Übungsfamilie (Team-Entscheidung: beides je
+/// Familie — Spür-Familien bekommen später Zwischenimpulse, Atem-Familien
+/// tragen sich selbst; sichtbarer Hinweis ab visibleAfterSeconds).
+const Map<PracticeFamily, StillnessPolicy> stillnessPolicy = {
+${entries}
+};
+
+/// Hinweiszeile je Stille-Art (identisch mit dem Web-Demonstrator).
+const Map<HoldKind, String> stillnessLabels = {
+${labels}
+};
+`;
+}
+
+export function buildGlyphsDart(): string {
+  const styles = Object.entries(POSITION_GLYPHS)
+    .map(([style, positions]) => {
+      const posEntries = Object.entries(positions)
+        .map(([pos, prims]) => {
+          const parts = prims
+            .map((prim) =>
+              'circle' in prim
+                ? `      GlyphCircle(${prim.circle.cx}, ${prim.circle.cy}, ${prim.circle.r}),`
+                : `      GlyphLine([${prim.line.map(([x, y]) => `Offset(${x}, ${y})`).join(', ')}]),`,
+            )
+            .join('\n');
+          return `    GlyphPosition.${pos}: [\n${parts}\n    ],`;
+        })
+        .join('\n');
+      return `  GlyphStyle.${style}: {\n${posEntries}\n  },`;
+    })
+    .join('\n');
+  return `// GENERATED — nicht von Hand bearbeiten.
+// dart format off
+// Quelle: innenzeit_recommender (src/assets/positionGlyphs.ts).
+// Neu erzeugen mit:  npx tsx scripts/exportFlutter.ts  (im Recommender-Repo).
+
+import 'dart:ui';
+
+import 'position_glyph_types.dart';
+
+/// Positions-Glyphs (Raster 100×100, Grundlinie y=88) in beiden Stilen —
+/// die Stil-Entscheidung fällt im Übungs-Tab des Web-Demonstrators.
+const Map<GlyphStyle, Map<GlyphPosition, List<GlyphPrimitive>>> positionGlyphs = {
+${styles}
+};
+`;
+}
+
 function main(): void {
   const practicesPath = resolve(FLUTTER_APP, 'lib/data/practices.dart');
   writeFileSync(practicesPath, buildPracticesDart());
@@ -212,6 +310,14 @@ function main(): void {
   const moodsPath = resolve(FLUTTER_APP, 'lib/data/mood_profiles.dart');
   writeFileSync(moodsPath, buildMoodProfilesDart());
   console.log(`wrote ${moodsPath} (${MOODS.length} mood profiles)`);
+
+  const stillnessPath = resolve(FLUTTER_APP, 'lib/data/stillness_policy.dart');
+  writeFileSync(stillnessPath, buildStillnessDart());
+  console.log(`wrote ${stillnessPath}`);
+
+  const glyphsPath = resolve(FLUTTER_APP, 'lib/data/position_glyphs.dart');
+  writeFileSync(glyphsPath, buildGlyphsDart());
+  console.log(`wrote ${glyphsPath}`);
 
   const jsonPath = resolve(FLUTTER_APP, 'assets/data/narration.json');
   mkdirSync(dirname(jsonPath), { recursive: true });

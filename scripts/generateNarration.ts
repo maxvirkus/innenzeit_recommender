@@ -53,12 +53,7 @@ async function listVoices() {
   console.log('\nCopy the voice_id you want into ELEVENLABS_VOICE_ID in .env.');
 }
 
-/** Splits an instruction block into individual sentences ("lines"). */
-function splitSentences(text: string): string[] {
-  const parts = text.match(/[^.!?]+[.!?]+["“”»]?/g);
-  const trimmed = (parts ?? [text]).map((s) => s.trim()).filter(Boolean);
-  return trimmed.length > 0 ? trimmed : [text.trim()];
-}
+// Kanonische Satz-Teilung — einzige Quelle in src/domain/narrationSteps.ts.
 
 const round = (n: number) => Math.round(n * 1000) / 1000;
 

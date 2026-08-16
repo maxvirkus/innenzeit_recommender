@@ -66,3 +66,18 @@ alter table public.chat_transcripts enable row level security;
 alter table public.user_profile_notes enable row level security;
 grant all on public.chat_transcripts to service_role;
 grant all on public.user_profile_notes to service_role;
+
+-- Übungs-Systematik: Team-Feedback je Übung und optional je Schritt
+-- (ohne Zeitstempel-Granularität). Siehe api/exercise-feedback.ts.
+create table if not exists exercise_feedback (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  exercise_id text not null,
+  step_index int,
+  rating int check (rating between 1 and 5),
+  categories jsonb not null default '[]'::jsonb,
+  comment text,
+  glyph_style text,
+  author text
+);
+alter table exercise_feedback enable row level security;

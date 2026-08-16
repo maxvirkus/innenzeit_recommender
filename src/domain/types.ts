@@ -39,6 +39,19 @@ export type StateGoal =
  * free of "L1/L2/L3" naming to avoid that clash.
  */
 export type DepthCategory = 'basic' | 'moderate' | 'deep';
+
+/**
+ * Körperposition einer Übung. `sitzen_oder_liegen` für Übungen, die beides
+ * ausdrücklich anbieten („Setz oder leg dich"); `frei` für Übungen ohne
+ * Positionsanspruch (bequeme Haltung, Alltagsmoment).
+ */
+export type ExercisePosition =
+  | 'sitzen'
+  | 'liegen'
+  | 'stehen'
+  | 'gehen'
+  | 'sitzen_oder_liegen'
+  | 'frei';
 export type Experience = 'none' | 'some' | 'regular';
 
 /**
@@ -105,6 +118,15 @@ export interface InstructionStep {
   durationSeconds: number;
   /** Guidance text (German). Shown on screen and used verbatim for speech. */
   text: string;
+  /** Positionswechsel ab diesem Schritt (überschreibt Exercise.position). */
+  position?: ExercisePosition;
+  /**
+   * Bewusste Stille nach dem gesprochenen Teil dieses Schritts —
+   * überschreibt die Familien-Politik (src/domain/stillness.ts).
+   * `impulses`: kurze Zwischenimpulse, die in Phase 6 als eigene
+   * Audio-Zeilen in den Hold gelegt werden.
+   */
+  hold?: { kind: 'atmen' | 'spüren' | 'halten'; impulses?: string[] };
 }
 
 /**
@@ -191,6 +213,8 @@ export interface Exercise {
   emotionalDepth: 0 | 1 | 2 | 3;
   /** How much depth / readiness the practice asks for. */
   depthCategory: DepthCategory;
+  /** Grundposition der Übung (Schritte können per `position` wechseln). */
+  position: ExercisePosition;
   /**
    * Intended physiological/affective nudge of the practice on each mood
    * dimension (roughly -3..+3). Positive raises the dimension, negative lowers
@@ -239,6 +263,12 @@ export interface NarrationWord {
  * carries per-word timings for word-level highlighting.
  */
 export interface NarrationLine {
+  /**
+   * 0-basierter Index des Anleitungsschritts, zu dem diese Zeile gehört.
+   * Wird beim Flutter-/Web-Export gesetzt (assignStepIndexes) — die Player
+   * teilen Text nicht mehr selbst in Sätze.
+   */
+  step?: number;
   text: string;
   startSeconds: number;
   endSeconds: number;

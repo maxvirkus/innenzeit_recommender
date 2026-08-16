@@ -1,0 +1,1685 @@
+{
+ "generatedAt": "2026-08-16",
+ "speechRate": 0.92,
+ "totals": {
+  "exercises": 24,
+  "withErrors": 0,
+  "withWarnings": 10,
+  "errors": 0,
+  "warnings": 46
+ },
+ "exercises": [
+  {
+   "id": "five_four_three_two_one",
+   "title": "5-4-3-2-1",
+   "family": "grounding",
+   "position": "frei",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 25,
+     "speakSeconds": 12.7,
+     "pauseSeconds": 12.3,
+     "holdKind": "halten",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 30,
+     "speakSeconds": 17,
+     "pauseSeconds": 13,
+     "holdKind": "halten",
+     "flags": []
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 30,
+     "speakSeconds": 15.1,
+     "pauseSeconds": 14.9,
+     "holdKind": "halten",
+     "flags": []
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 30,
+     "speakSeconds": 13.7,
+     "pauseSeconds": 16.3,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 25,
+     "speakSeconds": 15.4,
+     "pauseSeconds": 9.6,
+     "holdKind": "halten",
+     "flags": []
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 20,
+     "speakSeconds": 10.7,
+     "pauseSeconds": 9.3,
+     "holdKind": "halten",
+     "flags": []
+    },
+    {
+     "index": 6,
+     "budgetSeconds": 20,
+     "speakSeconds": 13.8,
+     "pauseSeconds": 6.2,
+     "holdKind": "halten",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "physiological_sigh",
+   "title": "Physiological Sigh",
+   "family": "slow_breathing",
+   "position": "sitzen_oder_liegen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 20,
+     "speakSeconds": 16.1,
+     "pauseSeconds": 3.9,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 30,
+     "speakSeconds": 15.6,
+     "pauseSeconds": 14.4,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 30,
+     "speakSeconds": 13.8,
+     "pauseSeconds": 16.2,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 25,
+     "speakSeconds": 13.1,
+     "pauseSeconds": 11.9,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 15,
+     "speakSeconds": 9.3,
+     "pauseSeconds": 5.7,
+     "holdKind": "atmen",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "four_six_breathing",
+   "title": "4/6 Atmung",
+   "family": "slow_breathing",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 25,
+     "speakSeconds": 16.9,
+     "pauseSeconds": 8.1,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 45,
+     "speakSeconds": 12,
+     "pauseSeconds": 33,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 50,
+     "speakSeconds": 13.5,
+     "pauseSeconds": 36.5,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 50,
+     "speakSeconds": 10.4,
+     "pauseSeconds": 39.6,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 45,
+     "speakSeconds": 11.7,
+     "pauseSeconds": 33.3,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 25,
+     "speakSeconds": 10,
+     "pauseSeconds": 15,
+     "holdKind": "atmen",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "box_breathing",
+   "title": "Box Breathing",
+   "family": "slow_breathing",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 14.8,
+     "pauseSeconds": 15.2,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 50,
+     "speakSeconds": 16.9,
+     "pauseSeconds": 33.1,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 50,
+     "speakSeconds": 9.9,
+     "pauseSeconds": 40.1,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 50,
+     "speakSeconds": 13.3,
+     "pauseSeconds": 36.7,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 10.1,
+     "pauseSeconds": 49.9,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coherent_breathing",
+   "title": "Kohärentes Atmen",
+   "family": "slow_breathing",
+   "position": "frei",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 17.7,
+     "pauseSeconds": 12.3,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 60,
+     "speakSeconds": 15.6,
+     "pauseSeconds": 44.4,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 60,
+     "speakSeconds": 13.7,
+     "pauseSeconds": 46.3,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.5,
+     "pauseSeconds": 45.5,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 12.4,
+     "pauseSeconds": 47.6,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 30,
+     "speakSeconds": 9.9,
+     "pauseSeconds": 20.1,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power_breath",
+   "title": "Power Breath",
+   "family": "activation_breathing",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 15.8,
+     "pauseSeconds": 14.2,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 40,
+     "speakSeconds": 15.5,
+     "pauseSeconds": 24.5,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 40,
+     "speakSeconds": 11.4,
+     "pauseSeconds": 28.6,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 40,
+     "speakSeconds": 11.4,
+     "pauseSeconds": 28.6,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 30,
+     "speakSeconds": 13.3,
+     "pauseSeconds": 16.7,
+     "holdKind": "atmen",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "body_scan",
+   "title": "Body Scan",
+   "family": "body_scan",
+   "position": "sitzen_oder_liegen",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 39s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 41s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 42s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 5: 42s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 6: 41s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 7: 42s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 15.8,
+     "pauseSeconds": 14.2,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 55,
+     "speakSeconds": 15.8,
+     "pauseSeconds": 39.2,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 55,
+     "speakSeconds": 14.2,
+     "pauseSeconds": 40.8,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 55,
+     "speakSeconds": 13.5,
+     "pauseSeconds": 41.5,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 55,
+     "speakSeconds": 13,
+     "pauseSeconds": 42,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 55,
+     "speakSeconds": 14.4,
+     "pauseSeconds": 40.6,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 6,
+     "budgetSeconds": 55,
+     "speakSeconds": 13.4,
+     "pauseSeconds": 41.6,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "self_compassion",
+   "title": "Selbstmitgefühl",
+   "family": "self_compassion",
+   "position": "frei",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 43s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 45s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 42s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 5: 48s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 13.5,
+     "pauseSeconds": 16.5,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 60,
+     "speakSeconds": 17.5,
+     "pauseSeconds": 42.5,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 60,
+     "speakSeconds": 15,
+     "pauseSeconds": 45,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 60,
+     "speakSeconds": 17.8,
+     "pauseSeconds": 42.2,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 12.4,
+     "pauseSeconds": 47.6,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 30,
+     "speakSeconds": 9.6,
+     "pauseSeconds": 20.4,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goal_visualization",
+   "title": "Zielvisualisierung",
+   "family": "visualization",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 45s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 45s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 46s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 5: 47s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 15.9,
+     "pauseSeconds": 14.1,
+     "holdKind": "spüren",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.6,
+     "pauseSeconds": 45.4,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.8,
+     "pauseSeconds": 45.2,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 60,
+     "speakSeconds": 13.6,
+     "pauseSeconds": 46.4,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 13.1,
+     "pauseSeconds": 46.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 30,
+     "speakSeconds": 11.1,
+     "pauseSeconds": 18.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "activating_breath",
+   "title": "Aktivierende Atmung",
+   "family": "activation_breathing",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 18.1,
+     "pauseSeconds": 11.9,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 50,
+     "speakSeconds": 14.5,
+     "pauseSeconds": 35.5,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 50,
+     "speakSeconds": 15,
+     "pauseSeconds": 35,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 50,
+     "speakSeconds": 13.4,
+     "pauseSeconds": 36.6,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 17.2,
+     "pauseSeconds": 42.8,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energy_meditation",
+   "title": "Energie-Meditation",
+   "family": "attention_focus",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 13.6,
+     "pauseSeconds": 16.4,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.2,
+     "pauseSeconds": 45.8,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.9,
+     "pauseSeconds": 45.1,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 60,
+     "speakSeconds": 15.1,
+     "pauseSeconds": 44.9,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 12.6,
+     "pauseSeconds": 47.4,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 30,
+     "speakSeconds": 10.4,
+     "pauseSeconds": 19.6,
+     "holdKind": "atmen",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "gratitude_reflection",
+   "title": "Dankbarkeits-Reflexion",
+   "family": "gratitude",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 43s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 45s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 46s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 17.4,
+     "pauseSeconds": 12.6,
+     "holdKind": "spüren",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 60,
+     "speakSeconds": 17.2,
+     "pauseSeconds": 42.8,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.9,
+     "pauseSeconds": 45.1,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.1,
+     "pauseSeconds": 45.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 30,
+     "speakSeconds": 11.1,
+     "pauseSeconds": 18.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "breath_counting",
+   "title": "Atem zählen",
+   "family": "attention_focus",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 13.4,
+     "pauseSeconds": 16.6,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 50,
+     "speakSeconds": 14.7,
+     "pauseSeconds": 35.3,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 50,
+     "speakSeconds": 11.5,
+     "pauseSeconds": 38.5,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 50,
+     "speakSeconds": 13.3,
+     "pauseSeconds": 36.7,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.3,
+     "pauseSeconds": 45.7,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hand_on_heart",
+   "title": "Hand aufs Herz",
+   "family": "self_compassion",
+   "position": "sitzen_oder_liegen",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 35s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 36s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 37s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 5: 46s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 15.9,
+     "pauseSeconds": 14.1,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 50,
+     "speakSeconds": 14.9,
+     "pauseSeconds": 35.1,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 50,
+     "speakSeconds": 13.8,
+     "pauseSeconds": 36.2,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 50,
+     "speakSeconds": 13.1,
+     "pauseSeconds": 36.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 13.9,
+     "pauseSeconds": 46.1,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grounding_breath",
+   "title": "Erdungsatmung",
+   "family": "slow_breathing",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 15,
+     "pauseSeconds": 15,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 50,
+     "speakSeconds": 15.8,
+     "pauseSeconds": 34.2,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 50,
+     "speakSeconds": 12.4,
+     "pauseSeconds": 37.6,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 50,
+     "speakSeconds": 15.7,
+     "pauseSeconds": 34.3,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 13.6,
+     "pauseSeconds": 46.4,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emotion_body_location",
+   "title": "Emotion im Körper lokalisieren",
+   "family": "body_scan",
+   "position": "sitzen_oder_liegen",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 42s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 46s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 41s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 5: 45s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 12.3,
+     "pauseSeconds": 17.7,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 60,
+     "speakSeconds": 17.6,
+     "pauseSeconds": 42.4,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.1,
+     "pauseSeconds": 45.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 60,
+     "speakSeconds": 18.7,
+     "pauseSeconds": 41.3,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 15.2,
+     "pauseSeconds": 44.8,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 30,
+     "speakSeconds": 11.2,
+     "pauseSeconds": 18.8,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "loving_kindness",
+   "title": "Liebevolle Güte (Metta)",
+   "family": "self_compassion",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 33s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 38s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 40s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 5: 38s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 6: 36s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 13.6,
+     "pauseSeconds": 16.4,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 55,
+     "speakSeconds": 22.3,
+     "pauseSeconds": 32.7,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 55,
+     "speakSeconds": 16.8,
+     "pauseSeconds": 38.2,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 55,
+     "speakSeconds": 15.2,
+     "pauseSeconds": 39.8,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 55,
+     "speakSeconds": 16.9,
+     "pauseSeconds": 38.1,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 50,
+     "speakSeconds": 13.6,
+     "pauseSeconds": 36.4,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "savoring",
+   "title": "Genussmoment",
+   "family": "gratitude",
+   "position": "sitzen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 25,
+     "speakSeconds": 15.1,
+     "pauseSeconds": 9.9,
+     "holdKind": "spüren",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 40,
+     "speakSeconds": 17.1,
+     "pauseSeconds": 22.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 40,
+     "speakSeconds": 15.2,
+     "pauseSeconds": 24.8,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 45,
+     "speakSeconds": 18,
+     "pauseSeconds": 27,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 30,
+     "speakSeconds": 15.3,
+     "pauseSeconds": 14.7,
+     "holdKind": "spüren",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "morning_activation",
+   "title": "Sanfte Aktivierung",
+   "family": "activation_breathing",
+   "position": "stehen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 30,
+     "speakSeconds": 13.2,
+     "pauseSeconds": 16.8,
+     "holdKind": "atmen",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 45,
+     "speakSeconds": 16.2,
+     "pauseSeconds": 28.8,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 45,
+     "speakSeconds": 13.8,
+     "pauseSeconds": 31.2,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 45,
+     "speakSeconds": 14.7,
+     "pauseSeconds": 30.3,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 45,
+     "speakSeconds": 13.9,
+     "pauseSeconds": 31.1,
+     "holdKind": "atmen",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 30,
+     "speakSeconds": 10.7,
+     "pauseSeconds": 19.3,
+     "holdKind": "atmen",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "walking_grounding",
+   "title": "Gehende Erdung",
+   "family": "grounding",
+   "position": "gehen",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 25,
+     "speakSeconds": 14,
+     "pauseSeconds": 11,
+     "holdKind": "halten",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 40,
+     "speakSeconds": 17.7,
+     "pauseSeconds": 22.3,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 45,
+     "speakSeconds": 13.2,
+     "pauseSeconds": 31.8,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 45,
+     "speakSeconds": 14.8,
+     "pauseSeconds": 30.2,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 45,
+     "speakSeconds": 13.1,
+     "pauseSeconds": 31.9,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 40,
+     "speakSeconds": 13.9,
+     "pauseSeconds": 26.1,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "progressive_relaxation",
+   "title": "Progressive Muskelentspannung",
+   "family": "body_scan",
+   "position": "sitzen_oder_liegen",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 38s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 42s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 40s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 5: 42s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 6: 40s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 7: 31s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 40,
+     "speakSeconds": 17.4,
+     "pauseSeconds": 22.6,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 55,
+     "speakSeconds": 17.3,
+     "pauseSeconds": 37.7,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 55,
+     "speakSeconds": 13.3,
+     "pauseSeconds": 41.7,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 55,
+     "speakSeconds": 15.3,
+     "pauseSeconds": 39.7,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 55,
+     "speakSeconds": 13.4,
+     "pauseSeconds": 41.6,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 55,
+     "speakSeconds": 15.4,
+     "pauseSeconds": 39.6,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 6,
+     "budgetSeconds": 45,
+     "speakSeconds": 14.1,
+     "pauseSeconds": 30.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sleep_body_scan",
+   "title": "Einschlaf-Bodyscan",
+   "family": "body_scan",
+   "position": "liegen",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 42s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 47s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 46s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 5: 46s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 6: 47s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 7: 31s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 40,
+     "speakSeconds": 14.7,
+     "pauseSeconds": 25.3,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 60,
+     "speakSeconds": 18,
+     "pauseSeconds": 42,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 60,
+     "speakSeconds": 13.1,
+     "pauseSeconds": 46.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 60,
+     "speakSeconds": 14.5,
+     "pauseSeconds": 45.5,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 60,
+     "speakSeconds": 13.9,
+     "pauseSeconds": 46.1,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 60,
+     "speakSeconds": 12.9,
+     "pauseSeconds": 47.1,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 6,
+     "budgetSeconds": 40,
+     "speakSeconds": 8.6,
+     "pauseSeconds": 31.4,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 7,
+     "budgetSeconds": 40,
+     "speakSeconds": 12,
+     "pauseSeconds": 28,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rain_emotions",
+   "title": "RAIN – mit schwierigen Gefühlen",
+   "family": "self_compassion",
+   "position": "sitzen_oder_liegen",
+   "errors": [],
+   "warnings": [
+    "Schritt 2: 54s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 3: 53s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 4: 54s bewusste Stille — Impuls-Kandidat (Phase 6)",
+    "Schritt 5: 50s bewusste Stille — Impuls-Kandidat (Phase 6)"
+   ],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 40,
+     "speakSeconds": 15,
+     "pauseSeconds": 25,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 70,
+     "speakSeconds": 16.4,
+     "pauseSeconds": 53.6,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 70,
+     "speakSeconds": 16.8,
+     "pauseSeconds": 53.2,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 70,
+     "speakSeconds": 16.4,
+     "pauseSeconds": 53.6,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 70,
+     "speakSeconds": 19.8,
+     "pauseSeconds": 50.2,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille",
+      "impuls-kandidat"
+     ]
+    },
+    {
+     "index": 5,
+     "budgetSeconds": 40,
+     "speakSeconds": 14.1,
+     "pauseSeconds": 25.9,
+     "holdKind": "spüren",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mindful_ritual",
+   "title": "Achtsames Ritual",
+   "family": "grounding",
+   "position": "frei",
+   "errors": [],
+   "warnings": [],
+   "steps": [
+    {
+     "index": 0,
+     "budgetSeconds": 25,
+     "speakSeconds": 13.6,
+     "pauseSeconds": 11.4,
+     "holdKind": "halten",
+     "flags": []
+    },
+    {
+     "index": 1,
+     "budgetSeconds": 40,
+     "speakSeconds": 15.9,
+     "pauseSeconds": 24.1,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 2,
+     "budgetSeconds": 40,
+     "speakSeconds": 12.1,
+     "pauseSeconds": 27.9,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 3,
+     "budgetSeconds": 45,
+     "speakSeconds": 14,
+     "pauseSeconds": 31,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    },
+    {
+     "index": 4,
+     "budgetSeconds": 30,
+     "speakSeconds": 14.8,
+     "pauseSeconds": 15.2,
+     "holdKind": "halten",
+     "flags": [
+      "bewusste-stille"
+     ]
+    }
+   ]
+  }
+ ]
+}

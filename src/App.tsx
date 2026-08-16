@@ -8,6 +8,7 @@ import { BackgroundPage } from './components/BackgroundPage';
 import { CombinatoricsExplorer } from './components/CombinatoricsExplorer';
 import { SettingsPanel } from './components/SettingsPanel';
 import { AnalyticsPage } from './components/AnalyticsPage';
+import { ExercisesPage } from './components/ExercisesPage';
 import { GuideChat } from './components/GuideChat';
 import { FeedbackPanel } from './components/FeedbackPanel';
 import { ProfileSummary } from './components/ProfileSummary';
@@ -50,7 +51,7 @@ export default function App() {
   return <AuthedApp />;
 }
 
-type Tab = 'recommender' | 'combinatorics' | 'background' | 'analytics';
+type Tab = 'recommender' | 'exercises' | 'combinatorics' | 'background' | 'analytics';
 
 function AuthedApp() {
   const [tab, setTab] = useState<Tab>('recommender');
@@ -63,6 +64,12 @@ function AuthedApp() {
           onClick={() => { setTab('recommender'); track('tab_switch', { tab: 'recommender' }); }}
         >
           Recommender
+        </button>
+        <button
+          className={tab === 'exercises' ? 'active' : ''}
+          onClick={() => { setTab('exercises'); track('tab_switch', { tab: 'exercises' }); }}
+        >
+          Übungen
         </button>
         <button
           className={tab === 'combinatorics' ? 'active' : ''}
@@ -85,6 +92,7 @@ function AuthedApp() {
       </nav>
 
       {tab === 'recommender' && <RecommenderApp />}
+      {tab === 'exercises' && <ExercisesPage />}
       {tab === 'combinatorics' && <CombinatoricsExplorer />}
       {tab === 'background' && <BackgroundPage />}
       {tab === 'analytics' && <AnalyticsPage />}

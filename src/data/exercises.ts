@@ -19,6 +19,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['grounding', 'stress_reduction'],
     longTermGoals: ['calm', 'stress_resilience'],
     family: 'grounding',
+    position: 'frei',
     mechanisms: ['sensory_grounding', 'attentional_anchoring'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -72,6 +73,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['stress_reduction', 'grounding'],
     longTermGoals: ['calm', 'stress_resilience'],
     family: 'slow_breathing',
+    position: 'sitzen_oder_liegen',
     mechanisms: ['parasympathetic_activation', 'attentional_anchoring'],
     evidenceProfile: {
       evidenceStrength: 3,
@@ -117,6 +119,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['stress_reduction', 'evening_regulation', 'grounding'],
     longTermGoals: ['calm', 'stress_resilience', 'sleep'],
     family: 'slow_breathing',
+    position: 'sitzen',
     mechanisms: ['parasympathetic_activation', 'attentional_anchoring'],
     evidenceProfile: {
       evidenceStrength: 3,
@@ -166,6 +169,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['focus', 'stress_reduction'],
     longTermGoals: ['focus', 'stress_resilience', 'calm'],
     family: 'slow_breathing',
+    position: 'sitzen',
     mechanisms: ['attentional_anchoring', 'parasympathetic_activation'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -211,6 +215,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['positive_integration', 'evening_regulation'],
     longTermGoals: ['calm', 'stress_resilience', 'sleep'],
     family: 'slow_breathing',
+    position: 'frei',
     mechanisms: ['parasympathetic_activation', 'interoceptive_awareness'],
     evidenceProfile: {
       evidenceStrength: 3,
@@ -260,6 +265,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['gentle_activation', 'focus'],
     longTermGoals: ['energy', 'focus'],
     family: 'activation_breathing',
+    position: 'sitzen',
     mechanisms: ['behavioral_activation'],
     evidenceProfile: {
       evidenceStrength: 1,
@@ -305,6 +311,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['emotional_support', 'evening_regulation', 'grounding'],
     longTermGoals: ['emotional_processing', 'calm', 'sleep'],
     family: 'body_scan',
+    position: 'sitzen_oder_liegen',
     mechanisms: ['interoceptive_awareness', 'attentional_anchoring'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -358,6 +365,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['emotional_support'],
     longTermGoals: ['self_compassion', 'emotional_processing'],
     family: 'self_compassion',
+    position: 'frei',
     mechanisms: ['self_compassion', 'interoceptive_awareness'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -407,6 +415,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['focus', 'positive_integration'],
     longTermGoals: ['focus', 'energy'],
     family: 'visualization',
+    position: 'sitzen',
     mechanisms: ['cognitive_reappraisal', 'positive_affect_broadening'],
     evidenceProfile: {
       evidenceStrength: 1,
@@ -457,6 +466,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['gentle_activation', 'focus'],
     longTermGoals: ['energy', 'focus'],
     family: 'activation_breathing',
+    position: 'sitzen',
     mechanisms: ['behavioral_activation', 'attentional_anchoring'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -503,6 +513,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['gentle_activation', 'grounding'],
     longTermGoals: ['energy', 'calm'],
     family: 'attention_focus',
+    position: 'sitzen',
     mechanisms: ['behavioral_activation', 'interoceptive_awareness'],
     evidenceProfile: {
       evidenceStrength: 1,
@@ -554,6 +565,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['positive_integration', 'emotional_support'],
     longTermGoals: ['self_compassion', 'emotional_processing', 'calm'],
     family: 'gratitude',
+    position: 'sitzen',
     mechanisms: ['positive_affect_broadening'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -600,6 +612,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['focus', 'evening_regulation'],
     longTermGoals: ['focus', 'calm'],
     family: 'attention_focus',
+    position: 'sitzen',
     mechanisms: ['attentional_anchoring'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -646,6 +659,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['emotional_support', 'grounding'],
     longTermGoals: ['self_compassion', 'calm'],
     family: 'self_compassion',
+    position: 'sitzen_oder_liegen',
     mechanisms: ['self_compassion', 'interoceptive_awareness'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -692,6 +706,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['grounding', 'stress_reduction', 'evening_regulation'],
     longTermGoals: ['calm', 'stress_resilience'],
     family: 'slow_breathing',
+    position: 'sitzen',
     mechanisms: ['parasympathetic_activation', 'sensory_grounding'],
     evidenceProfile: {
       evidenceStrength: 3,
@@ -738,6 +753,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['emotional_support'],
     longTermGoals: ['emotional_processing', 'self_compassion'],
     family: 'body_scan',
+    position: 'sitzen_oder_liegen',
     mechanisms: ['interoceptive_awareness', 'self_compassion'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -788,6 +804,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['positive_integration'],
     longTermGoals: ['self_compassion', 'emotional_processing'],
     family: 'self_compassion',
+    position: 'sitzen',
     mechanisms: ['self_compassion', 'positive_affect_broadening'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -838,6 +855,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['positive_integration'],
     longTermGoals: ['calm', 'stress_resilience'],
     family: 'gratitude',
+    position: 'sitzen',
     mechanisms: ['positive_affect_broadening', 'attentional_anchoring'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -885,6 +903,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['gentle_activation', 'focus'],
     longTermGoals: ['energy', 'focus'],
     family: 'activation_breathing',
+    position: 'stehen',
     mechanisms: ['behavioral_activation', 'attentional_anchoring'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -936,6 +955,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['grounding', 'gentle_activation'],
     longTermGoals: ['calm', 'energy'],
     family: 'grounding',
+    position: 'gehen',
     mechanisms: ['sensory_grounding', 'behavioral_activation'],
     evidenceProfile: {
       evidenceStrength: 2,
@@ -986,6 +1006,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['stress_reduction', 'evening_regulation', 'grounding'],
     longTermGoals: ['calm', 'stress_resilience', 'sleep'],
     family: 'body_scan',
+    position: 'sitzen_oder_liegen',
     mechanisms: ['parasympathetic_activation', 'interoceptive_awareness'],
     evidenceProfile: {
       evidenceStrength: 3,
@@ -1041,6 +1062,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['evening_regulation'],
     longTermGoals: ['sleep', 'calm'],
     family: 'body_scan',
+    position: 'liegen',
     mechanisms: ['interoceptive_awareness', 'parasympathetic_activation'],
     evidenceProfile: {
       evidenceStrength: 3,
@@ -1099,6 +1121,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['emotional_support'],
     longTermGoals: ['emotional_processing', 'self_compassion', 'deep_experience'],
     family: 'self_compassion',
+    position: 'sitzen_oder_liegen',
     mechanisms: ['self_compassion', 'cognitive_reappraisal', 'interoceptive_awareness'],
     evidenceProfile: {
       evidenceStrength: 3,
@@ -1149,6 +1172,7 @@ export const EXERCISES: Exercise[] = [
     stateGoals: ['grounding', 'positive_integration'],
     longTermGoals: ['calm'],
     family: 'grounding',
+    position: 'frei',
     mechanisms: ['sensory_grounding', 'positive_affect_broadening'],
     evidenceProfile: {
       evidenceStrength: 2,

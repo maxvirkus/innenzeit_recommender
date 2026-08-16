@@ -2373,3 +2373,43 @@ details.calc-step > summary.calc-step-head:hover .calc-step-chevron {
   padding: 6px 0;
   border-bottom: 1px solid var(--border);
 }
+
+/* ---- Übungs-Tab (Übungs-Systematik) ---- */
+.ex-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin-top: 16px; }
+.ex-tile { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-align: left; padding: 14px 16px; border: 1px solid var(--border, #ddd); border-radius: 14px; background: var(--card-bg, #fff); cursor: pointer; }
+.ex-tile:hover { border-color: #8e8bc5; }
+.ex-tile-title { font-weight: 600; }
+.ex-tile-meta { font-size: 12px; opacity: 0.7; }
+.ex-tile-glyphs { display: flex; gap: 6px; color: #6b68a1; }
+.ex-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.ex-gruen { background: #4a7a5c; }
+.ex-gelb { background: #c9a24a; }
+.ex-rot { background: #b34f4f; }
+.ex-back { background: none; border: none; color: #6b68a1; cursor: pointer; padding: 0 0 8px; }
+.ex-badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.ex-badges .badge, .badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgba(107,104,161,0.12); }
+.ex-findings { border-left: 3px solid #c9a24a; padding: 4px 12px; margin: 12px 0; }
+.ex-error { color: #b34f4f; margin: 4px 0; }
+.ex-warning { color: #8a6522; margin: 4px 0; }
+.ex-glyph-compare { display: flex; gap: 32px; margin: 8px 0 16px; }
+.ex-glyph-option { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.ex-glyph-row { display: flex; gap: 10px; color: #6b68a1; min-height: 48px; align-items: center; }
+.ex-steps { display: flex; flex-direction: column; gap: 14px; margin: 8px 0 16px; }
+.ex-step-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; }
+.ex-step-num { width: 22px; height: 22px; border-radius: 50%; background: rgba(107,104,161,0.15); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; }
+.ex-step-pos { color: #6b68a1; font-weight: 600; }
+.ex-flag { font-size: 10px; padding: 1px 7px; border-radius: 999px; background: rgba(138,101,34,0.15); color: #8a6522; }
+.ex-flag-bewusste-stille { background: rgba(74,122,92,0.15); color: #4a7a5c; }
+.ex-flag-impuls-kandidat { background: rgba(107,104,161,0.18); color: #6b68a1; }
+.ex-bar { height: 10px; border-radius: 5px; background: repeating-linear-gradient(90deg, rgba(107,104,161,0.18) 0 6px, transparent 6px 10px); overflow: hidden; margin: 6px 0; min-width: 40px; }
+.ex-bar-speak { height: 100%; background: linear-gradient(90deg, #6b68a1, #8e8bc5); border-radius: 5px; }
+.ex-step-text { font-size: 13.5px; opacity: 0.85; margin: 2px 0 0; }
+.ex-feedback-form { display: flex; flex-direction: column; gap: 10px; margin: 8px 0 16px; }
+.ex-form-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ex-rate { width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(107,104,161,0.4); background: none; cursor: pointer; }
+.ex-rate.active { background: #6b68a1; color: #fff; }
+.ex-cats { gap: 12px; }
+.ex-cat { display: flex; align-items: center; gap: 5px; font-size: 13px; }
+.ex-feedback-form textarea, .ex-feedback-form input, .ex-feedback-form select { font: inherit; padding: 8px 10px; border: 1px solid rgba(107,104,161,0.3); border-radius: 8px; }
+.ex-feedback-list { display: flex; flex-direction: column; gap: 12px; }
+.ex-feedback-item { border-top: 1px solid rgba(107,104,161,0.15); padding-top: 8px; font-size: 14px; }
