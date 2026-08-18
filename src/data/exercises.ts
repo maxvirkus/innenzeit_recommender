@@ -67,7 +67,7 @@ export const EXERCISES: Exercise[] = [
   },
   {
     id: 'physiological_sigh',
-    title: 'Physiological Sigh',
+    title: 'Seufzer-Atmung',
     description: 'Eine kurze Atemtechnik zur schnellen Regulation.',
     durationMinutes: 2,
     stateGoals: ['stress_reduction', 'grounding'],
@@ -163,7 +163,7 @@ export const EXERCISES: Exercise[] = [
   },
   {
     id: 'box_breathing',
-    title: 'Box Breathing',
+    title: 'Quadrat-Atmung',
     description: 'Eine strukturierte Atemübung für Ruhe und Fokus.',
     durationMinutes: 4,
     stateGoals: ['focus', 'stress_reduction'],
@@ -259,7 +259,7 @@ export const EXERCISES: Exercise[] = [
   },
   {
     id: 'power_breath',
-    title: 'Power Breath',
+    title: 'Kraft-Atmung',
     description: 'Eine aktivierende Atemübung für mehr Energie.',
     durationMinutes: 3,
     stateGoals: ['gentle_activation', 'focus'],
@@ -305,7 +305,7 @@ export const EXERCISES: Exercise[] = [
   },
   {
     id: 'body_scan',
-    title: 'Body Scan',
+    title: 'Bodyscan',
     description: 'Eine ruhige Körperwahrnehmungsübung.',
     durationMinutes: 6,
     stateGoals: ['emotional_support', 'evening_regulation', 'grounding'],

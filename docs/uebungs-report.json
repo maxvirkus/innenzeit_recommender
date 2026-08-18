@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-08-16",
+ "generatedAt": "2026-08-18",
  "speechRate": 0.92,
  "totals": {
   "exercises": 24,
@@ -79,7 +79,7 @@
   },
   {
    "id": "physiological_sigh",
-   "title": "Physiological Sigh",
+   "title": "Seufzer-Atmung",
    "family": "slow_breathing",
    "position": "sitzen_oder_liegen",
    "errors": [],
@@ -195,7 +195,7 @@
   },
   {
    "id": "box_breathing",
-   "title": "Box Breathing",
+   "title": "Quadrat-Atmung",
    "family": "slow_breathing",
    "position": "sitzen",
    "errors": [],
@@ -321,7 +321,7 @@
   },
   {
    "id": "power_breath",
-   "title": "Power Breath",
+   "title": "Kraft-Atmung",
    "family": "activation_breathing",
    "position": "sitzen",
    "errors": [],
@@ -377,7 +377,7 @@
   },
   {
    "id": "body_scan",
-   "title": "Body Scan",
+   "title": "Bodyscan",
    "family": "body_scan",
    "position": "sitzen_oder_liegen",
    "errors": [],
