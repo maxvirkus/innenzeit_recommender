@@ -84,10 +84,18 @@ function groupStats(
     .sort((a, b) => (b.avgRating ?? 0) - (a.avgRating ?? 0));
 }
 
+interface AppEventRow {
+  created_at: string;
+  install_id: string;
+  event: string;
+  props: Record<string, unknown> | null;
+}
+
 async function loadData() {
   const supabase = getSupabase();
   if (!supabase) return null;
-  const [feedback, transcripts, notes] = await Promise.all([
+  const since = new Date(Date.now() - 30 * 86400_000).toISOString();
+  const [feedback, transcripts, notes, appEvents] = await Promise.all([
     supabase
       .from('session_feedback')
       .select('*')
@@ -103,20 +111,69 @@ async function loadData() {
       .select('*')
       .order('created_at', { ascending: false })
       .limit(200),
+    supabase
+      .from('app_events')
+      .select('created_at,install_id,event,props')
+      .gte('created_at', since)
+      .order('created_at', { ascending: false })
+      .limit(10000),
   ]);
   return {
     feedback: (feedback.data ?? []) as FeedbackRow[],
     transcripts: (transcripts.data ?? []) as TranscriptRow[],
     notes: (notes.data ?? []) as NoteRow[],
+    appEvents: (appEvents.data ?? []) as AppEventRow[],
   };
 }
 
 function buildSummary(data: NonNullable<Awaited<ReturnType<typeof loadData>>>) {
-  const { feedback, transcripts, notes } = data;
+  const { feedback, transcripts, notes, appEvents } = data;
+  // iOS-App-Telemetrie (letzte 30 Tage): anonyme Install-IDs, 7 KPI-Events.
+  const countEvent = (name: string) =>
+    appEvents.filter((e) => e.event === name).length;
+  const app = {
+    totalEvents: appEvents.length,
+    activeInstalls: new Set(appEvents.map((e) => e.install_id)).size,
+    byEvent: [...new Set(appEvents.map((e) => e.event))]
+      .map((event) => ({ event, n: countEvent(event) }))
+      .sort((a, b) => b.n - a.n),
+    funnel: {
+      onboarding: countEvent('onboarding_complete'),
+      loop: countEvent('loop_complete'),
+      stille: countEvent('stille_complete'),
+      paywall: countEvent('paywall_view'),
+      purchase: countEvent('purchase'),
+    },
+    paywallByCtx: Object.entries(
+      appEvents
+        .filter((e) => e.event === 'paywall_view')
+        .reduce<Record<string, number>>((acc, e) => {
+          const ctx = String(e.props?.ctx ?? 'unbekannt');
+          acc[ctx] = (acc[ctx] ?? 0) + 1;
+          return acc;
+        }, {}),
+    ).map(([ctx, n]) => ({ ctx, n })),
+    dailyActive: [...Array(14)]
+      .map((_, i) => {
+        const day = new Date(Date.now() - i * 86400_000)
+          .toISOString()
+          .slice(0, 10);
+        return {
+          date: day,
+          n: new Set(
+            appEvents
+              .filter((e) => e.created_at.slice(0, 10) === day)
+              .map((e) => e.install_id),
+          ).size,
+        };
+      })
+      .reverse(),
+  };
   const chats = transcripts.filter((t) => t.state_goal !== 'reflection');
   const reflections = transcripts.filter((t) => t.state_goal === 'reflection');
 
   return {
+    app,
     feedback: {
       total: feedback.length,
       avgRating: avg(feedback.map((r) => r.rating)),

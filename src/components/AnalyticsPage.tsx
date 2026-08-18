@@ -14,7 +14,23 @@ interface GroupStat {
   avgRating: number | null;
 }
 
+interface AppSummary {
+  totalEvents: number;
+  activeInstalls: number;
+  byEvent: { event: string; n: number }[];
+  funnel: {
+    onboarding: number;
+    loop: number;
+    stille: number;
+    paywall: number;
+    purchase: number;
+  };
+  paywallByCtx: { ctx: string; n: number }[];
+  dailyActive: { date: string; n: number }[];
+}
+
 interface Summary {
+  app: AppSummary;
   feedback: {
     total: number;
     avgRating: number | null;
@@ -141,6 +157,48 @@ export function AnalyticsPage() {
           deterministisch aggregiert, Erkenntnisse per Claude destilliert.
         </p>
       </header>
+
+      <div className="card">
+        <h3>App (iOS) · letzte 30 Tage</h3>
+        {data.app.totalEvents === 0 ? (
+          <p className="muted">
+            Noch keine App-Telemetrie — Events erscheinen hier, sobald die
+            iOS-App im Feld ist (anonyme Install-IDs, 7 KPI-Events).
+          </p>
+        ) : (
+          <>
+            <div className="analytics-stats">
+              <Stat label="Aktive Installationen" value={data.app.activeInstalls} />
+              <Stat label="Events gesamt" value={data.app.totalEvents} />
+              <Stat label="Onboarding fertig" value={data.app.funnel.onboarding} />
+              <Stat label="Übungen abgeschlossen" value={data.app.funnel.loop} />
+              <Stat label="Stille-Momente" value={data.app.funnel.stille} />
+              <Stat label="Paywall gesehen" value={data.app.funnel.paywall} />
+              <Stat label="Käufe" value={data.app.funnel.purchase} />
+            </div>
+            <table className="analytics-table">
+              <tbody>
+                {data.app.byEvent.map((e) => (
+                  <tr key={e.event}>
+                    <td>{e.event}</td>
+                    <td className="num">{e.n}×</td>
+                  </tr>
+                ))}
+                {data.app.paywallByCtx.map((c2) => (
+                  <tr key={c2.ctx}>
+                    <td className="muted">paywall · Kontext „{c2.ctx}"</td>
+                    <td className="num">{c2.n}×</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="muted">
+              Täglich aktive Installationen (14 Tage):{' '}
+              {data.app.dailyActive.map((d) => d.n).join(' · ')}
+            </p>
+          </>
+        )}
+      </div>
 
       <div className="card">
         <h3>Überblick</h3>

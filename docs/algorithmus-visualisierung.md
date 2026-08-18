@@ -1,4 +1,4 @@
-# Wie der Empfehlungs-Algorithmus rechnet
+so sieht # Wie der Empfehlungs-Algorithmus rechnet
 
 Diese Seite erklärt **für das Team** (ohne Code lesen zu müssen), wie aus den
 angetippten Stimmungen eine konkrete Übungs­empfehlung wird. Es gibt bewusst

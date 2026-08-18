@@ -8,6 +8,16 @@ See [README.md](README.md) for the full concept, scoring model, and deployment
 steps. This file captures what an AI agent needs to be productive and avoid
 known pitfalls.
 
+## Twin-Repo-Kontrakt (wichtigste Regel)
+
+Die iOS-App (`../innenzeit-app`) trägt einen 1:1-Dart-Port dieses Algorithmus,
+bewiesen durch 113 Golden-Fixture-Tests. **Nach jeder Änderung an
+`src/domain/` oder `src/data/`:** `npx tsx scripts/exportFlutter.ts` und
+`npx tsx scripts/generateGoldenFixtures.ts` ausführen, dann `flutter test` im
+App-Repo. `npm test` hier schlägt bei vergessenem Export/Fixture fehl
+(Drift-Wächter). Übungs-Änderungen folgen dem Lebenszyklus in
+[docs/uebungs-systematik.md](docs/uebungs-systematik.md).
+
 ## Commands
 
 ```bash
