@@ -1,0 +1,14 @@
+# Secret-Scan für das öffentliche Recommender-Repo. Erlaubt die
+# Beispieldateien; ein echter Key (sb_secret_/service_role/sk-ant-) schlägt an.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Beispieldateien und öffentliche Client-Werte"
+regexes = [
+  '''sb_publishable_[A-Za-z0-9_-]{16,}''',
+]
+paths = [
+  '''\.env\.example''',
+  '''\.gitleaks\.toml''',
+]
