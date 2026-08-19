@@ -19,7 +19,7 @@ export type GlyphPrimitive =
 
 export type GlyphStyle = 'silhouette' | 'abstrakt';
 
-export type GlyphPosition = 'sitzen' | 'liegen' | 'stehen' | 'gehen';
+export type GlyphPosition = 'sitzen' | 'liegen' | 'stehen' | 'gehen' | 'frei';
 
 export const POSITION_GLYPHS: Record<
   GlyphStyle,
@@ -48,6 +48,14 @@ export const POSITION_GLYPHS: Record<
       { line: [[50, 60], [42, 88]] }, // Bein
       { line: [[50, 60], [58, 88]] }, // Bein
       { line: [[26, 88], [74, 88]] }, // Boden
+    ],
+    // Frei: Präsenz über dem Boden, ohne Beine und ohne Kontakt — die
+    // Achse endet in der Luft. Sagt „keine vorgegebene Haltung", ohne eine
+    // der anderen zu imitieren.
+    frei: [
+      { circle: { cx: 50, cy: 34, r: 9 } },
+      { line: [[50, 43], [50, 64]] }, // Achse, endet frei
+      { line: [[24, 88], [76, 88]] }, // Boden
     ],
     // Gehen: leicht geneigte Achse, Schrittstellung, Boden.
     gehen: [
@@ -85,6 +93,12 @@ export const POSITION_GLYPHS: Record<
       { line: [[42, 40], [50, 88]] },
       { line: [[50, 64], [70, 82]] }, // Richtungsimpuls
       { line: [[20, 88], [80, 88]] },
+    ],
+    // Frei: schwebender Kreis über der Grundlinie — Präsenz ohne Form.
+    frei: [
+      { circle: { cx: 50, cy: 40, r: 10 } },
+      { line: [[50, 50], [50, 66]] },
+      { line: [[26, 88], [74, 88]] },
     ],
   },
 };
